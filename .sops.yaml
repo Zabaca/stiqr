@@ -5,8 +5,9 @@
 # the encrypted blobs. Anything stored here should be a key we are willing to
 # rotate rather than one we cannot replace.
 #
-# Only James's operator machine for now. Deploys run from his laptop
-# (`bunx @zabaca/zbc apply production`), so there is no CI key to add yet.
+# Only James, for now. Deploys run from his laptop (`bunx @zabaca/zbc apply production`), so there is no CI key to add yet.
+# His Mac's own age key (age1mkwj...) was dropped as a recipient on 2026-12-07 at his word: the file opens through the Key Broker
+# (`keyBroker` in zbc.config.ts) or with the offline key.
 # Two more recipients, added 2026-12-07 so that deleting the Mac's keys cannot lock James out:
 #   age18z7vej...  `james`, a people-only Key Broker key at keys.zabaca.com. Only James's Cloudflare Access
 #                   sign-in reaches it; no CI rule admits it.
@@ -15,6 +16,5 @@
 #
 creation_rules:
   - age: >-
-      age1mkwj9hhvaer3ks5rd0ujzvmzwq56vdwlzruy2pld4zm6r73jl40qg4p343,
       age18z7vejc5dljen4al6cajn82djp4psxhh337kfwjergksn6ptdggs6sz2yw,
       age1mxyp0sfcpckajrw3ufyekap6mdcnrdqau2s2jeugp8ng9ep8cc6qyh9hud

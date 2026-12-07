@@ -1,3 +1,5 @@
+> **Decommissioned on 2026-12-07.** The `stiqr` Cloudflare Worker was deleted with `zbc destroy production web`, which took its custom domain `stiqr.zabaca.com` and that hostname's DNS record with it, and the `stiqr.james-99a.workers.dev` address stopped answering. The project had no D1, KV, R2, Durable Object, Access app, schedule or GitHub secret. The code stays here as history; `zbc apply production` would redeploy it. The Cerebras and Groq keys it used (in `packages/infra/environments/production/secrets.yaml`) are to be revoked in those consoles.
+
 # Stiqr
 
 An AI-powered visual canvas platform for creating interactive component-based interfaces.

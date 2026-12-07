@@ -8,5 +8,13 @@
 # Only James's operator machine for now. Deploys run from his laptop
 # (`bunx @zabaca/zbc apply production`), so there is no CI key to add yet.
 creation_rules:
+  # The first recipient of each rule below is a key held by the Key Broker at
+  # keys.zabaca.com (zbc ADR-0024). It is added beside the recipients each file
+  # already had; none is removed. Nothing uses it until the project sets
+  # `keyBroker: { url }` in zbc.config.ts.
+  - path_regex: environments/production/secrets\.yaml$
+    age: >-
+      age1lwk8gejhenspwevcxtm8xu7v9tkfzydfnjuf4clh85u68n0wuacqrqejvk,
+      age1mkwj9hhvaer3ks5rd0ujzvmzwq56vdwlzruy2pld4zm6r73jl40qg4p343
   - age: >-
       age1mkwj9hhvaer3ks5rd0ujzvmzwq56vdwlzruy2pld4zm6r73jl40qg4p343
